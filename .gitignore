@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/venv/
+backend/env/
+.pytest_cache/
+
+# SQLite Databases & Local Uploads
+backend/data/uploads/*.wav
+backend/data/processed/*.png
+backend/data/processed/*.json
+backend/data/reports/*.pdf
+backend/data/smart_lung.db
+backend/data/smart_lung.db-journal
+
+# Node & Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# OS Files
+.DS_Store
+Thumbs.db
+
